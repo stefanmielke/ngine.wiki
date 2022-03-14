@@ -1,3 +1,3 @@
 Welcome to the NGine wiki!
 
-#### Under construction
+Please select a topic from the sidebar.
