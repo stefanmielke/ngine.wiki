@@ -55,12 +55,12 @@ We support 3 different themes (no customization yet):
 
 ### Dark
 
-![Dark Theme](Images/Dark-Theme.png)
+[[Images/Dark-Theme.png]]
 
 ### Light
 
-![Light Theme](Images/Light-Theme.png)
+[[Images/Light-Theme.png]]
 
 ### Classic
 
-![Classic Theme](Images/Classic-Theme.png)
+[[Images/Classic-Theme.png]]
