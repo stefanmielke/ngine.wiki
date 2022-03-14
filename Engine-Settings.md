@@ -1,6 +1,6 @@
 # Engine Settings
 
-![Engine Settings](Images/Engine-Settings.png)
+[[Images/Engine-Settings.png]]
 
 Located on the right panel, provides the user with common configurations that are not related to any project.
 
