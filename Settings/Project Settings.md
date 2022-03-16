@@ -10,7 +10,7 @@ Its configurations are kept inside the file `ngine.project.json` on the project 
 
 Contains information that should be set, or things used by some of the modules.
 
-### Names
+### Info
 
 > Name
 
@@ -19,6 +19,14 @@ Name that will go inside the rom that identifies your game.
 > Rom
 
 Name of the rom file that will be generated. Also used by the `Run` command and anything that uses the rom file inside the engine.
+
+> Save Type
+
+Save type used by the ROM. Save type support may vary based on emulator or flashcart. Make sure to check the N64Brew wiki for more information.
+
+> Region Free
+
+If your ROM is not specific for a region (NTSC/PAL).
 
 ### Custom Content Pipeline
 
