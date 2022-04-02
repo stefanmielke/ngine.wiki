@@ -6,7 +6,7 @@ This Wiki is still under construction.
 
 These are the pages with content:
 
-[UI](https://github.com/stefanmielke/ngine/wiki/UI)
-[Engine Settings](https://github.com/stefanmielke/ngine/wiki/Engine-Settings)
-[Project Settings](https://github.com/stefanmielke/ngine/wiki/Project-Settings)
-[Scripts](https://github.com/stefanmielke/ngine/wiki/Scripts)
+- [UI](https://github.com/stefanmielke/ngine/wiki/UI)
+- [Engine Settings](https://github.com/stefanmielke/ngine/wiki/Engine-Settings)
+- [Project Settings](https://github.com/stefanmielke/ngine/wiki/Project-Settings)
+- [Scripts](https://github.com/stefanmielke/ngine/wiki/Scripts)
