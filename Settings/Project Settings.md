@@ -86,10 +86,7 @@ Remember to also click 'Save' to keep this in-sync when you re-open the project.
 
 You can set which modules will be active on this tab.
 
----
-
 ### Libdragon Modules
----
 
 > Audio
 
@@ -148,11 +145,7 @@ Enables the use of the Timer library on libdragon.
 
 Enables the use of the RTC functions on libdragon.
 
----
-
 ### Libdragon-Extensions Modules
-
----
 
 > Memory Pool
 
