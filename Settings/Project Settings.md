@@ -60,9 +60,36 @@ Used by the `memory pool` module, is used to set the amount of memory that will 
 
 You can access this memory pool through the variable `scene_memory_pool` that is set inside `src/game.gen.h` if the `memory pool` module is active.
 
+## Libdragon Tab
+
+You can manage your libdragon installation that is used for this project.
+
+> Update Libdragon
+
+This will run 'libdragon update', which will update your docker container with the latest version available.
+
+> Re-Build Libdragon
+
+This will run 'libdragon install', which will build and install the code inside the 'libdragon' folder. This can be used when you modify the libdragon source, or change branches.
+
+> Branch
+
+This can be used to change the libdragon branch you are using (eg.: if you want to test functionality that is still in-progress).
+
+For that you can simply type the name of the branch and click 'Update'. After that you should use 'Re-Build Libdragon' to build the version for that branch.
+
+If you want to revert to the standard branch, you can click 'Reset', then click 'Update' and then 'Re-Build Libdragon'.
+
+Remember to also click 'Save' to keep this in-sync when you re-open the project.
+
 ## Modules Tab
 
 You can set which modules will be active on this tab.
+
+---
+
+### Libdragon Modules
+---
 
 > Audio
 
@@ -113,6 +140,20 @@ Enables the use of the USB debug library (requires a flashcart with USB support)
 
 Enables the use of DFS (dragon file system). This enables imported content to be used inside the game.
 
+> Timer
+
+Enables the use of the Timer library on libdragon.
+
+> Real-Time Clock (RTC) - new on 1.1.0
+
+Enables the use of the RTC functions on libdragon.
+
+---
+
+### Libdragon-Extensions Modules
+
+---
+
 > Memory Pool
 
 Enables the use of the Memory Pool library from `libdragon-extensions`.
@@ -124,10 +165,6 @@ You can set the memory limits on the `General` tab. Refer to that to know more a
 Enables the use of the Scene Manager library from `libdragon-extensions`.
 
 This will also enable the usage of scenes inside the engine. Refer to `Scenes` documentation for more information.
-
-> Timer
-
-Enables the use of the Timer library on libdragon.
 
 ## Audio Tab
 
