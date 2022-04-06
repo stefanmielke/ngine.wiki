@@ -64,3 +64,11 @@ We support 3 different themes (no customization yet):
 ### Classic
 
 [[Images/Classic-Theme.png]]
+
+## Engine Settings File
+
+> new on 1.2.0
+
+The buttons here provide ways to open and reload the file that has all the settings in case you want to check or manually edit it.
+
+When you open the file, it will use the editor configured.

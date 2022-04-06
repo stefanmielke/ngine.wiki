@@ -20,6 +20,14 @@ stage_1
 intro_script
 ```
 
+## Editing
+
+To edit a script, you can find the script under the `src/scripts/` folder, double-click on the script to open it using the configured editor, or right-click and select 'Edit'.
+
+## Deleting
+
+To delete a script, you have to right-click on the script and then select 'Delete'.
+
 ## Functions
 
 There are four functions on each script:

@@ -4,11 +4,11 @@
 
 On the top you have the main menu and the main actions you can perform on the project.
 
-On the left panel you have the scene settings.
+On the left panel you have all the scenes and the selected scene settings.
 
 On the middle, the panel with the content browsers, where you can see/edit all the content inside the project.
 
-On the right panel you have all the scenes, the project settings, and the engine settings.
+On the right panel you have the project settings, and the engine settings.
 
 And at the bottom you have the output window, that will display _most_ (but not all) output from the commands it runs.
 
