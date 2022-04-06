@@ -42,10 +42,6 @@ This script will be used even if the screens module is not used.
 
 Refer to the `scripts` documentation for more info.
 
-### Initial Screen
-
-If the screen module is used, you can select the screen that will be loaded when the game starts here.
-
 ### Memory Reserve
 
 > Global Memory Reserve (KB)
