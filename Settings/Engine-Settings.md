@@ -65,6 +65,10 @@ We support 3 different themes (no customization yet):
 
 [[Images/Classic-Theme.png]]
 
+### Dark Gray
+
+[[Images/DarkGray-Theme.png]]
+
 ## Engine Settings File
 
 > new on 1.2.0
