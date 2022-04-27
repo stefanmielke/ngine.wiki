@@ -43,3 +43,12 @@ This view will re-adjust according to the window size.
 [[Images/Editing-Asset.png]]
 
 To edit any asset you can simply left-click on them and its settings will be displayed at the bottom of the Content Browser. You can check the details for each type of content on their respective wiki pages.
+
+# Options
+
+On each asset, by right-clicking, you can see the options you have for them:
+
+- Edit Settings: allow you to open the settings window for that asset (same as if you left-click it)
+- Copy DFS Path: will copy the path you will use when loading the asset in your game.
+    - This option will change for maps, where it will give the option to copy the DFS path for each individual layer.
+- Delete: will delete the asset. This action is not reversable, and will also delete the asset inside the assets folder.
