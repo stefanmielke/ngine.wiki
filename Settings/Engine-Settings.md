@@ -8,7 +8,7 @@ It creates a file called `ngine.engine.json` on the app location that stores the
 
 ## Emulator Path
 
-Is used by the action `Run` to know what is the executable it should use.
+Is used by the `Run` actions to know what is the executable it should use.
 
 The command will be appended with the rom name. Using the first example below, the command would be `/n64/tools/mupen64plus/mupen64plus-gui PATH/TO/ROM_NAME.z64`
 
@@ -37,7 +37,7 @@ Using VS Code:
 
 ## Libdragon Exe Path
 
-This is the path for the Libdragon CLI executable.
+This is the path for the Libdragon CLI executable. By default it will use the version bundled with NGine, but you can un-check `Use Bundled` and set the path for a version you prefer.
 
 It supports the PATH variable, so, if you are used to running just 'libdragon', you can do the same here.
 
@@ -76,3 +76,7 @@ We support 3 different themes (no customization yet):
 The buttons here provide ways to open and reload the file that has all the settings in case you want to check or manually edit it.
 
 When you open the file, it will use the editor configured.
+
+> new on 2.0
+
+You can also open the engine folder on file explorer by clicking the `Open Engine Folder` button.
