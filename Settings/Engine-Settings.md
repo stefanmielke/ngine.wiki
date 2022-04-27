@@ -51,7 +51,7 @@ Using a custom path to the exe:
 
 ## Theme
 
-We support 3 different themes (no customization yet):
+We support 4 different themes (no customization yet):
 
 ### Dark
 
