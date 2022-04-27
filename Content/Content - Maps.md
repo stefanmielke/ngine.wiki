@@ -45,7 +45,7 @@ For each map the exporter will generate a folder, and put all CSV files related 
 
 The only difference between the Tiled and LDtk exporters, is that the LDtk exporter supports multiple maps, so it will generate an additional folder (using the map's `Name` field), before the folder for the map. You can see the difference on the examples below.
 
-### Examples:
+### Examples
 
 Given a Tiled map named "plains", with a DFS Folder "/maps/", and 3 layers called "background", "objects", and "foreground", the generated files will be:
 - /maps/plains/background.map
