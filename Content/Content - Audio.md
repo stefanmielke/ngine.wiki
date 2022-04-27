@@ -2,6 +2,4 @@
 
 ## Importing
 
-## Browser
-
 ## Editing
